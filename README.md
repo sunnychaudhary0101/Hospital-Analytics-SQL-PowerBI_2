@@ -35,4 +35,4 @@ SQL Server (SSMS), Power BI, DAX
 - `powerbi/` dashboard file
 
 ## Author
-Sunny Chaudhary | [LinkedIn](https://www.linkedin.com/in/YOUR-LINK)
+Sunny Chaudhary | [LinkedIn](https://www.linkedin.com/in/sunny-chaudhary-3668a7353/)
