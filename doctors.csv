@@ -1,0 +1,37 @@
+Doctor_ID,Doctor_Name,Department,Experience_Years,Consultation_Fee
+D001,Dr. Rekha Bansal,cardiology,31,1150
+D002,Dr. Swati Dubey,Cardiology,29,1100
+D003,Dr. Sapna Khan,Cardiology,29,1100
+D004,Dr. Nidhi Chaudhary,Cardiology,18,900
+D005,Dr. Nidhi Kumar,Orthopedics,35,1150
+D006,Dr. Anjali Malik,Orthopedics,,950
+D007,Dr. Gaurav Ansari,Orthopedics,23,900
+D008,Dr. Neha Bansal,Orthopedics,31,1050
+D009,Dr. Vikas Nagar,Pediatrics,35,1000
+D010,Dr. Ramesh Joshi,ORTHOPEDICS,6,450
+D011,Dr. Nisha Chaudhary,Pediatrics,6,450
+D012,Dr. Harish Jain,Pediatrics,8,500
+D013,Dr. Rani Tyagi,Neurology,18,900
+D014,Dr. Neha Goyal,Neurology,22,1000
+D015,Dr. Varun Pal,Neurology,29,1100
+D016,Dr. Anjali Gupta,Neurology,5,700
+D017,Dr. Preeti Gupta,Oncology,14,950
+D018,Dr. Sapna Tyagi,Oncology,,850
+D019,Dr. Imran Yadav,Oncology,22,1100
+D020,Dr. Mukesh Gupta,Oncology,12,900
+D021,Dr. Kavita Agarwal,Gen. Medicine,30,900
+D022,Dr. Suresh Singh,General Medicine,5,450
+D023,Dr. Manish Nagar,General Medicine,23,750
+D024,Dr. Vikas Rawat,General Medicine,28,850
+D025,Dr. Nidhi Bansal,Gynecology,20,700
+D026,Dr. Mukesh Bhati,Gynecology,17,650
+D027,Dr. Nitin Chaudhary,Gynecology,32,950
+D028,Dr. Naveen Chaudhary,Gynecology,32,950
+D029,Dr. Sonia Pal,Gastroenterology,25,800
+D030,Dr. Swati Sethi,Gastroenterology,11,550
+D031,Dr. Seema Kapoor,Gastroenterology,28,
+D032,Dr. Swati Saxena,Gastroenterology,7,500
+D033,Dr. Vijay Jain,Nephrology,26,950
+D034,Dr. Anita Pandey,Nephrology,18,800
+D035,Dr. Nidhi Sethi,Nephrology,9,650
+D036,Dr. Imran Mishra,Nephrology,23,900
